@@ -1,0 +1,10 @@
+# Please refer https://aka.ms/HTTPSinContainer on how to setup an https developer certificate for your ASP.NET Core service.
+
+services:
+  shoppingapp:
+    image: shoppingapp
+    build:
+      context: .
+      dockerfile: ShoppingApp/Dockerfile
+    ports:
+      - 5129:5129
