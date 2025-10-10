@@ -1,6 +1,7 @@
 {
 	"version": "2.0.0",
 	"tasks": [
+		// docker Task
 		{
 			"type": "docker-build",
 			"label": "docker-build: debug",
@@ -60,6 +61,37 @@
 			"netCore": {
 				"appProject": "${workspaceFolder}/ShoppingApp/ShoppingApp.csproj"
 			}
-		}
+		},
+		// Web Application + Web API 
+		{
+      "label": "run API",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "watch",
+        "run",
+        "--project",
+        "${workspaceFolder}/ShoppingAPI/ShoppingAPI.csproj"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "run WebApp",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "watch",
+        "run",
+        "--project",
+        "${workspaceFolder}/ShoppingApp/ShoppingApp.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Run API + WebApp",
+      "dependsOn": ["run API", "run WebApp"],
+      "dependsOrder": "parallel"
+    }
 	]
 }

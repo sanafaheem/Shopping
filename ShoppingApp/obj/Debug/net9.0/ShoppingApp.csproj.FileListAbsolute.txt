@@ -95,3 +95,6 @@
 /Users/faheem/Documents/Sana/Shopping/ShoppingApp/obj/Debug/net9.0/ShoppingApp.pdb
 /Users/faheem/Documents/Sana/Shopping/ShoppingApp/obj/Debug/net9.0/ShoppingApp.genruntimeconfig.cache
 /Users/faheem/Documents/Sana/Shopping/ShoppingApp/obj/Debug/net9.0/ref/ShoppingApp.dll
+/Users/faheem/Documents/Sana/Shopping/ShoppingApp/bin/Debug/net9.0/Newtonsoft.Json.dll
+/Users/faheem/Documents/Sana/Shopping/ShoppingApp/obj/Debug/net9.0/ShoppingApp.csproj.AssemblyReference.cache
+/Users/faheem/Documents/Sana/Shopping/ShoppingApp/obj/Debug/net9.0/Shopping.B1597000.Up2Date

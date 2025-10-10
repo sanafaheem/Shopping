@@ -1,6 +1,12 @@
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddHttpClient("ShoppingAPIClient",(sp, client) =>
+            {
+                client.BaseAddress = new Uri("http://localhost:5000/"); // Shopping.API url 
+                // var config = sp.GetRequiredService<IConfiguration>();    
+                // client.BaseAddress = new Uri(config["ShoppingAPIUrl"]);
+            });
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
